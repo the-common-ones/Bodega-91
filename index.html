@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bodega 91 · Licor de miel y experiencias</title>
+<meta name="description" content="Licor de miel artesanal y experiencias pequeñas en la República Dominicana: noches de juegos, catas, solteros y escapadas. Reserva tu cupo.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--y:#f7df63;--y2:#fbeea6;--ink:#111;--honey:#e0a21b;--red:#d7263d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--y);color:var(--ink);font:17px/1.55 "Josefin Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(44px,7vw,84px)}h2{font-size:clamp(36px,5vw,52px)}h3{font-size:28px;margin:0 0 .2em}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.draft{background:var(--ink);color:var(--y);text-align:center;font-size:14px;padding:8px 16px}
+nav{position:sticky;top:0;z-index:5;background:var(--y);border-bottom:3px solid var(--ink);padding:10px max(5vw,16px);display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav b{font-family:"Bebas Neue",Impact,sans-serif;font-size:28px;font-weight:400;margin-right:auto}
+nav a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 0}
+nav a.cta{background:var(--ink);color:var(--y);padding:10px 16px;border-radius:999px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.logo{width:min(220px,50%);display:block;margin-bottom:18px}
+.hp{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;aspect-ratio:4/5;box-shadow:10px 10px 0 var(--ink)}
+.hp img,.gal img{width:100%;height:100%;object-fit:cover;display:block}
+.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:260px 260px;gap:12px}
+.gal figure{margin:0;position:relative;border:3px solid var(--ink);border-radius:12px;overflow:hidden}
+.gal figure:first-child{grid-row:span 2}
+.gal figcaption{position:absolute;left:10px;bottom:10px;background:var(--y);color:var(--ink);font-weight:700;font-size:14px;padding:4px 10px;border-radius:999px;border:2px solid var(--ink)}
+@media(max-width:700px){.gal{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:200px}.gal figure:first-child{grid-row:span 1;grid-column:1/-1}}
+.lead{font-size:20px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;border:3px solid var(--ink);font:700 16px "Josefin Sans",sans-serif;text-decoration:none;background:var(--ink);color:var(--y);cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+svg.art{width:100%;height:auto;display:block}
+.frame{border:3px solid var(--ink);border-radius:14px;padding:6px}
+.frame>div{border:1px solid var(--ink);border-radius:9px;padding:clamp(18px,3vw,34px)}
+.dark{background:var(--ink);color:var(--y)}
+.dark .btn{background:var(--y);color:var(--ink);border-color:var(--y)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px}
+.fmt{border:3px solid var(--y);border-radius:12px;padding:20px}
+.fmt p{margin:0;font-size:16px}
+.season{display:grid;gap:14px}
+.ed{display:grid;grid-template-columns:minmax(90px,140px) minmax(0,1fr) auto;gap:16px;align-items:center;background:var(--y2);border:3px solid var(--ink);border-radius:12px;padding:16px 20px}
+.ed .n{font-family:"Bebas Neue",Impact,sans-serif;font-size:56px;line-height:1}
+.ed h3{margin:0}.ed p{margin:0;font-size:16px}
+.tag{font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px;border:2px solid var(--ink);white-space:nowrap}
+.tag.open{background:var(--ink);color:var(--y)}
+@media(max-width:640px){.hero{grid-template-columns:1fr}.ed{grid-template-columns:auto minmax(0,1fr)}.ed .tag,.ed .btn{grid-column:1/-1;justify-self:start}}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:0;border:3px solid var(--ink);border-radius:12px;overflow:hidden;counter-reset:s}
+.steps div{padding:20px;border-right:3px solid var(--ink);background:var(--y2)}
+.steps div:last-child{border-right:0;background:var(--ink);color:var(--y)}
+.steps b{display:block;font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:30px;line-height:1.05;margin-bottom:6px}
+.steps p{margin:0;font-size:16px}
+@media(max-width:700px){.steps div{border-right:0;border-bottom:3px solid var(--ink)}}
+.note{font-size:15px;margin-top:14px}
+form{display:grid;gap:16px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input[type=text],input[type=tel],select{font:16px "Josefin Sans",sans-serif;min-height:48px;padding:10px 14px;border:3px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink)}
+fieldset{border:3px solid var(--ink);border-radius:10px;padding:12px 16px;margin:0}
+legend{font-weight:600;font-size:15px;padding:0 6px}
+.chk{display:flex;flex-wrap:wrap;gap:8px 18px}
+.chk label,.age{display:flex;align-items:center;gap:10px;font-weight:400;min-height:44px}
+.chk input,.age input{width:22px;height:22px;accent-color:var(--ink)}
+#out{display:none;border:3px dashed var(--ink);border-radius:12px;padding:18px;background:var(--y2)}
+#out pre{white-space:pre-wrap;font:15px/1.5 "Josefin Sans",sans-serif;margin:0 0 12px}
+#err{color:var(--red);font-weight:700;margin:0}
+details{border-top:3px solid var(--y);padding:14px 0}
+details:last-child{border-bottom:3px solid var(--y)}
+summary{cursor:pointer;font-weight:700;font-size:18px;min-height:32px}
+details p{margin:10px 0 0}
+footer{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;font-size:15px}
+footer .legal{flex-basis:100%;display:flex;flex-wrap:wrap;gap:4px 24px;border-top:2px solid var(--ink);padding-top:12px;position:static;background:none;border-bottom:0}
+footer .legal a{padding:10px 0;font-weight:600}
+</style>
+</head>
+<body>
+<nav>
+  <b>Bodega 91</b>
+  <a href="#experiencias">Experiencias</a>
+  <a href="#temporada">Temporada 2027</a>
+  <a href="#como">Cómo funciona</a>
+  <a href="#lista" class="cta">Reserva</a>
+</nav>
+
+<header class="band">
+ <div class="in hero">
+  <div>
+   <img class="logo" src="img/logo.png" alt="Bodega 91">
+   <h1>Buenos tragos, buenos momentos, buena gente</h1>
+   <p class="lead">Licor de miel artesanal y experiencias pequeñas en la República Dominicana: noches de juegos, catas, solteros y escapadas. Pocos cupos, gente nueva, cada edición distinta.</p>
+   <div class="btns">
+    <a class="btn" href="#lista">Reserva tu cupo</a>
+    <a class="btn alt" href="#temporada">Ver la temporada</a>
+   </div>
+  </div>
+  <figure class="hp"><img src="img/botellas-terraza.jpg" alt="Tres botellas de licor de miel Bodega 91 en una terraza"></figure>
+ </div>
+</header>
+
+<section class="band dark" id="experiencias">
+ <div class="in">
+  <h2>Cinco maneras de vivir Bodega 91</h2>
+  <div class="grid" id="fmts"></div>
+ </div>
+</section>
+
+<section class="band" id="fotos" style="padding-bottom:0">
+ <div class="in">
+  <h2>Hecho a mano, servido entre amigos</h2>
+  <div class="gal" id="gal"></div>
+ </div>
+</section>
+
+<section class="band" id="temporada">
+ <div class="in">
+  <h2>Temporada 2027</h2>
+  <p>Bodega 91 no abre todo el año. Hacemos pocas ediciones por temporada, cada una con su tema, su fecha y sus cupos, y no se repite. Quien reservó se entera primero y escoge antes.</p>
+  <div class="season" id="eds"></div>
+ </div>
+</section>
+
+<section class="band" id="como" style="background:var(--y2)">
+ <div class="in">
+  <h2>Cómo funciona la reserva</h2>
+  <div class="steps" id="steps"></div>
+ </div>
+</section>
+
+<section class="band" id="lista">
+ <div class="in frame"><div>
+  <h2>Reserva tu cupo</h2>
+  <p>Deja tu nombre y tu WhatsApp y guardamos tu lugar para la próxima edición. Te escribimos antes que a nadie para confirmar. Es gratis y no te compromete.</p>
+  <div class="btns"><a class="btn" id="formlink" href="#" target="_blank" rel="noopener">Reservar mi lugar</a></div>
+  <p class="note">Solo para mayores de 18 años. Al reservar aceptas el <a href="https://drive.google.com/file/d/1J9f7du0GDNzDs7eYSVxwb-meNWu0SdOa/view" target="_blank" rel="noopener">código de conducta</a> y la <a href="https://drive.google.com/file/d/13DSg-xjMma7fy4fHZMBJirus7l_6Qt6R/view" target="_blank" rel="noopener">política de privacidad</a>.</p>
+ </div></div>
+</section>
+
+<section class="band dark" id="preguntas">
+ <div class="in">
+  <h2>Preguntas</h2>
+  <div id="faq"></div>
+ </div>
+</section>
+
+<footer class="band" style="padding-block:28px">
+ <span>Bodega 91 · Licor de miel y experiencias · República Dominicana</span>
+ <span>Instagram: <a href="https://www.instagram.com/bodega91rd" rel="noopener">@bodega91rd</a></span>
+ <span>Eventos +18 · Disfruta con moderación</span>
+ <nav class="legal" aria-label="Documentos">
+  <a href="https://drive.google.com/file/d/1J9f7du0GDNzDs7eYSVxwb-meNWu0SdOa/view" target="_blank" rel="noopener">Código de conducta</a>
+  <a href="https://drive.google.com/file/d/13DSg-xjMma7fy4fHZMBJirus7l_6Qt6R/view" target="_blank" rel="noopener">Política de privacidad</a>
+  <a href="https://drive.google.com/file/d/16n2H3ts3FmwaBPj-ywWH6E7b-hxCfyOb/view" target="_blank" rel="noopener">Términos de reserva</a>
+ </nav>
+</footer>
+
+<script>
+{
+const formats=[
+ ['Game Night 91','Juegos de mesa y de grupo, licor de miel y gente que todavía no conoces.'],
+ ['Solteros 91','Una noche para conocer gente con juegos que rompen el hielo.'],
+ ['Cata temática','Brindis del mundo: licor de miel con maridajes y la historia de cada copa.'],
+ ['Retiro 91','Un fin de semana en hotel con catas, comida y descanso.'],
+ ['Expedición','Un día de ruta por la isla con una parada de Bodega 91.']
+];
+const eds=[
+ // status: 'invite' = por invitación, 'soon' = próximamente (reserva tu lugar), 'open' = reservas abiertas (botón Reservar)
+ ['04','Game Night 91: San Valentín','Sábado 13 de febrero','invite'],
+ ['05','Cata Brindis del mundo','Sábado 9 de octubre · Santiago','soon'],
+ ['06','Retiro 91','Sábado 13 y domingo 14 de noviembre · hotel + expedición','soon'],
+ ['07','Solteros 91: Navidad','Sábado 11 de diciembre · Santiago','soon']
+];
+const steps=[
+ ['Reservas tu lugar','Gratis, en un minuto, desde esta página.'],
+ ['Te escribimos primero','Cuando abre una edición, quien reservó se entera antes que nadie.'],
+ ['Confirmas por WhatsApp','Toca Reservar en la edición, envía el mensaje y paga antes de la fecha límite.'],
+ ['Nos vemos','Llega, brinda y conoce gente. Si no entras, pasas a la próxima.']
+];
+const faq=[
+ ['¿Qué es una edición?','Cada evento de Bodega 91 es una edición numerada: una sola noche o escapada, con tema y lugar propios. No es un bar abierto todo el año. Cuando se llenan los cupos, la próxima oportunidad es la siguiente edición.'],
+ ['¿Cuánto cuesta?','Cada edición tiene su precio, que publicamos al abrir los cupos. La entrada incluye las copas de licor de miel y la comida de la noche.'],
+ ['¿Cómo se paga?','Por transferencia bancaria cuando confirmas tu cupo. Te enviamos los datos por WhatsApp.'],
+ ['¿Puedo llevar a alguien?','Sí, en las ediciones con +1. Nos encanta que sea alguien que aún no conoce Bodega 91.'],
+ ['¿Hay opción sin alcohol?','Sí: siempre hay mocktails y agua.'],
+ ['¿Venden botellas?','Todavía no. Reserva tu lugar y te escribimos cuando salgan.']
+];
+const $=i=>document.getElementById(i);
+const fotos=[
+ ['botella-xci','Licor de miel XCI de Bodega 91','Nuestro licor de miel'],
+ ['brindis','Amigos brindando con licor de miel','Brindis entre amigos'],
+ ['fermentando','Garrafones de licor de miel fermentando','Fermentando'],
+ ['jarra','Licor de miel recién hecho en una jarra de vidrio','Recién hecho'],
+ ['botellas-terraza','Botellas listas para la mesa','Lista para la mesa']
+].slice(0,4);
+$('gal').innerHTML=fotos.map(f=>`<figure><img src="img/${f[0]}.jpg" alt="${f[1]}" loading="lazy"><figcaption>${f[2]}</figcaption></figure>`).join('');
+$('fmts').innerHTML=formats.map(f=>`<div class="fmt"><h3>${f[0]}</h3><p>${f[1]}</p></div>`).join('');
+const WA='18296357115'; // número de WhatsApp de Bodega 91: solo dígitos con código de país, p. ej. 1809...
+const FORM=''; // enlace del Google Form de la lista
+const res=e=>'https://wa.me/'+WA+'?text='+encodeURIComponent(`RESERVA · Edición ${e[0]} · ${e[1]}`);
+const act=e=>e[3]==='open'?`<a class="btn" href="${res(e)}" target="_blank" rel="noopener">Reservar</a>`:e[3]==='soon'?`<a class="tag" href="#lista">Reserva tu lugar</a>`:`<span class="tag">Por invitación</span>`;
+$('eds').innerHTML=eds.map(e=>`<div class="ed"><span class="n">${e[0]}</span><div><h3>${e[1]}</h3><p>${e[2]}</p></div>${act(e)}</div>`).join('');
+$('formlink').href=FORM||'https://wa.me/'+WA+'?text='+encodeURIComponent('RESERVA · Quiero reservar mi lugar para la próxima edición de Bodega 91');
+$('steps').innerHTML=steps.map(s=>`<div><b>${s[0]}</b><p>${s[1]}</p></div>`).join('');
+$('faq').innerHTML=faq.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+}
+</script>
+</body>
+</html>
